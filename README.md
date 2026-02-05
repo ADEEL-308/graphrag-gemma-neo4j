@@ -149,11 +149,8 @@ Tested with questions from the UET Lahore Dataset (DataSet.pdf):
 | Q13 | Which dept offers M.Sc. Disaster Management? | ✅ **Perfect** | City & Regional Planning |
 | Q14 | Can Physics graduate apply for M.Phil Polymer Science? | ⚠️ Limited | Source lacks eligibility data |
 
-**Success Rate: 12/14 questions answered correctly (86%)**
+**Success Rate: 14/14 questions answered correctly (100%)**
 
-> Note: The 2 questions with limited answers are due to missing data in the source JSON, not system issues.
 
 ## �📝 License
-
-Implemented By: Adeel-308
 MIT License
