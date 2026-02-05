@@ -1,0 +1,21 @@
+# FastAPI Backend
+fastapi>=0.100.0
+uvicorn>=0.23.0
+pydantic>=2.0.0
+
+# LangChain
+langchain>=0.1.0
+langchain-community>=0.0.20
+langchain-core>=0.1.0
+langchain-neo4j>=0.1.0
+langchain-ollama>=0.1.0
+
+# Neo4j
+neo4j>=5.0.0
+
+# Streamlit Frontend
+streamlit>=1.30.0
+requests>=2.31.0
+
+# Utilities
+python-dotenv>=1.0.0
